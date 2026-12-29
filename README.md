@@ -5,9 +5,7 @@
 </picture>
 </p>
 
-I build web interfaces for products people work in all day: CRM, CMS, e-commerce and supply chain systems. My focus is reusable components, server-side rendering and screens that stay fast with a lot of data. I am now building my own backends with Java and Spring too.
-
-The sky above is painted by Starry Flow, a library I wrote.
+I love it
 
 ## Personal projects
 
