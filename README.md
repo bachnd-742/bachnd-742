@@ -1,7 +1,7 @@
 <p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.webp">
-  <img src="./assets/banner-light.webp" width="100%" alt="Nguyen Duy Bach, frontend developer growing into full stack, over a moving oil painting of the sky">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bachnd-742/bachnd-742/main/assets/banner-dark.webp">
+  <img src="https://raw.githubusercontent.com/bachnd-742/bachnd-742/main/assets/banner-light.webp" width="100%" alt="Nguyen Duy Bach, frontend developer growing into full stack, over a moving oil painting of the sky">
 </picture>
 </p>
 
@@ -41,8 +41,8 @@ The sky above is painted by Starry Flow, a library I wrote.
 ## What I work with
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
-  <img src="./assets/stack-light.svg" width="100%" alt="React, Next.js, TypeScript, Angular, Tailwind CSS, TanStack Query, Spring Boot, PostgreSQL, Docker, Vitest, Storybook, Flutter">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bachnd-742/bachnd-742/main/assets/stack-dark.svg">
+  <img src="https://raw.githubusercontent.com/bachnd-742/bachnd-742/main/assets/stack-light.svg" width="100%" alt="React, Next.js, TypeScript, Angular, Tailwind CSS, TanStack Query, Spring Boot, PostgreSQL, Docker, Vitest, Storybook, Flutter">
 </picture>
 
 ## Contact
