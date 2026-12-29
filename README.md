@@ -10,7 +10,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>Starry Flow</h3>
+      <h3><a href="https://github.com/bachnd-742/starry-flow">Starry Flow</a></h3>
       <p>Living oil paintings for the web. Brush strokes follow a flow field, the paint has thickness, and you can move the lamp. No runtime dependencies.</p>
       <p><code>TypeScript</code> <code>WebGL2</code> <code>Vitest</code></p>
     </td>
