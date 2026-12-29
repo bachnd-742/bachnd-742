@@ -1,11 +1,9 @@
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bachnd-742/bachnd-742/main/assets/banner-dark.webp">
-  <img src="https://raw.githubusercontent.com/bachnd-742/bachnd-742/main/assets/banner-light.webp" width="100%" alt="Nguyen Duy Bach, frontend developer growing into full stack, over a moving oil painting of the sky">
+  <img src="https://raw.githubusercontent.com/bachnd-742/bachnd-742/main/assets/banner-light.webp" width="100%" alt="Nguyen Duy Bach">
 </picture>
 </p>
-
-I love it
 
 ## Personal projects
 
